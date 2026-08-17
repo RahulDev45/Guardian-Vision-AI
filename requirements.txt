@@ -1,0 +1,7 @@
+ultralytics==8.4.21
+torch==2.5.1
+torchvision
+opencv-python
+numpy
+matplotlib
+PyYAML

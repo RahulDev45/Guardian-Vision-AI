@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3
+names: ['Motorcycle', 'With-helmet', 'Without-helmet']
+
+roboflow:
+  workspace: projecthelm
+  project: motor-cycle-helmet
+  version: 7
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/projecthelm/motor-cycle-helmet/dataset/7

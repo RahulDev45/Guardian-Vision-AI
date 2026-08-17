@@ -1,0 +1,10 @@
+train/
+valid/
+test/
+guardian_test/
+runs/
+*.pt
+*.onnx
+__pycache__/
+*.pyc
+.vscode/

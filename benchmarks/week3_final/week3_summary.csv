@@ -1,0 +1,11 @@
+Metric,Value
+Baseline FPS,16.68
+Optimized FPS,17.6
+FPS Improvement (%),5.52
+Baseline Inference Time (ms),59.95
+Optimized Inference Time (ms),56.81
+Inference Time Reduction (%),5.24
+Baseline mAP50,0.7978
+Optimized mAP50,0.8015
+Baseline mAP50-95,0.5121
+Optimized mAP50-95,0.5129

@@ -1,0 +1,5 @@
+image,status_code,helmet_status,risk_status,detection_count
+test1.jpg.png,200,COMPLIANT,LOW,2
+test2.jpg.png,200,COMPLIANT,LOW,1
+test3.jpg.png,200,NON_COMPLIANT,HIGH,5
+test4.jpg.png,200,COMPLIANT,LOW,3

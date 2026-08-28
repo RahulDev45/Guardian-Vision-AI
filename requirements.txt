@@ -5,3 +5,8 @@ opencv-python
 numpy
 matplotlib
 PyYAML
+fastapi
+uvicorn
+python-multipart
+requests
+pytest
